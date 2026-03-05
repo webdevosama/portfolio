@@ -102,13 +102,16 @@
       class="fixed inset-0 -z-10 hidden dark:block bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-slate-950"
     ></div>
     <!-- Optional light mode background (very subtle) -->
-    <div class="fixed inset-0 -z-10 dark:hidden bg-gradient-to-br from-gray-100/50 to-white/80"></div>
+    <div
+      class="fixed inset-0 -z-10 dark:hidden bg-gradient-to-br from-gray-100/50 to-white/80"
+    ></div>
 
     <!-- Component containers -->
     <div id="nav-container"></div>
     <div id="about-container"></div>
     <div id="stack-container"></div>
     <div id="projects-container"></div>
+
     <div id="contact-container"></div>
     <div id="footer-container"></div>
 
@@ -130,6 +133,7 @@
         await loadComponent("stack-container", "components/stack.html");
         await loadComponent("projects-container", "components/projects.html");
         await loadComponent("contact-container", "components/contact.html");
+        await loadComponent("articles-container", "components/articles.html");
         await loadComponent("footer-container", "components/footer.html");
 
         // Initialize features
